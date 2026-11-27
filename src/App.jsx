@@ -8,10 +8,9 @@ export default function App() {
   const [doves, setDoves] = useState([]);
   const [countdown, setCountdown] = useState({ days: '00', hours: '00', minutes: '00', seconds: '00' });
 
-  // 2 Photos from invitationData
+  // One photo from invitationData
   const galleryPhotos = INVITATION_DATA.gallery?.photos || [
-    { id: 1, src: INVITATION_DATA.images?.couple || "/couple.jpg", fallback: "/images/couple.jpg", alt: "Mohamed & Sally" },
-    { id: 2, src: INVITATION_DATA.images?.gallery2 || "/gallery_rings.jpg", fallback: "/images/gallery_rings.jpg", alt: "Wedding Rings" }
+    { id: 1, src: INVITATION_DATA.images?.couple || "/couple.jpg", fallback: "/images/couple.jpg", alt: "Mohamed & Sally" }
   ];
 
   // RSVP Form & Real-time State
@@ -345,13 +344,13 @@ export default function App() {
               <span className="divider-line"></span>
             </div>
 
-            {/* 4. PHOTO GALLERY (2 PHOTOS ONLY) */}
+            {/* 4. PHOTO GALLERY (1 PHOTO ONLY) */}
             <section className="photo-gallery-section">
               <h4 className="gallery-section-title">{INVITATION_DATA.gallery?.title || "PHOTO GALLERY"}</h4>
 
-              <div className="gallery-two-grid" dir="ltr">
-                {galleryPhotos.slice(0, 2).map((photo, idx) => (
-                  <div key={photo.id || idx} className="gallery-two-card">
+              <div className="gallery-single-grid" dir="ltr">
+                {galleryPhotos.slice(0, 1).map((photo, idx) => (
+                  <div key={photo.id || idx} className="gallery-single-card">
                     <img 
                       src={photo.src} 
                       alt={photo.alt || `Wedding photo ${idx + 1}`} 

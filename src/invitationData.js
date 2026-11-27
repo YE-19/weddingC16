@@ -13,9 +13,8 @@ export const INVITATION_DATA = {
     // صورة العروسين
     couple: "/couple.jpg",
 
-    // صور معرض الصور (صورتين فقط حسب الطلب)
+    // صورة معرض الصور
     gallery1: "/couple.jpg",
-    gallery2: "/gallery_rings.jpg",
 
     // صورة الأطفال في أسفل الدعوة
     children: "/children.png",
@@ -60,12 +59,11 @@ export const INVITATION_DATA = {
   // عبارة الدعوة الترحيبية بالإنجليزية
   welcomeMessage: "We would love to have you with us as we celebrate the beginning of our forever.",
 
-  // معرض الصور (صورتين فقط)
+  // معرض الصور (صورة واحدة)
   gallery: {
     title: "PHOTO GALLERY",
     photos: [
       { id: 1, src: "/couple.jpg", fallback: "/images/couple.jpg", alt: "Mohamed & Sally" },
-      { id: 2, src: "/gallery_rings.jpg", fallback: "/images/gallery_rings.jpg", alt: "Wedding Rings" },
     ],
     photoMainPortrait: "/couple.jpg",
   },
