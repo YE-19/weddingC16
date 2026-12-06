@@ -434,7 +434,9 @@ export default function App() {
               {INVITATION_DATA.location.hotelName && (
                 <p className="hotel-name-sub">{INVITATION_DATA.location.hotelName}</p>
               )}
-              <p className="address-full-text">{INVITATION_DATA.location.address}</p>
+              {INVITATION_DATA.location.address && (
+                <p className="address-full-text">{INVITATION_DATA.location.address}</p>
+              )}
 
               {/* Direct Maps App Button */}
               <div className="map-royal-card">

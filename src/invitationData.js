@@ -71,28 +71,29 @@ export const INVITATION_DATA = {
   // تفاصيل الموعد والوقت (العد التنازلي)
   schedule: {
     headingEn: "THE WEDDING PARTY WILL TAKE PLACE AT:",
-    timeDisplay: "04:00 PM",
+    timeDisplay: "3PM till 6PM",
     dateDayName: "SATURDAY",
     dateDayNameAr: "السبت",
     dateDayNumber: "12",
     dateMonthYear: "DECEMBER 2026",
     dateMonthYearAr: "ديسمبر ٢٠٢٦",
-    // تاريخ ووقت الحفل: 12 ديسمبر 2026 الساعة 04:00 عصراً
-    targetDateTime: "2026-12-12T16:00:00"
+    // تاريخ ووقت الحفل: 12 ديسمبر 2026 الساعة 3:00 عصراً
+    targetDateTime: "2026-12-12T15:00:00"
   },
 
   // تفاصيل المكان وخريطة الموقع
   location: {
     title: "LOCATION",
-    venueName: "Tiki - Blue Nile Boat",
-    venueNameAr: "تيكي - باخرة نايل بوت",
-    address: "Blue Nile Boat - Maadi Cournich Cairo, Egypt",
-    addressAr: "باخرة بلو نايل - كورنيش المعادي، القاهرة",
+    venueName: "Ovia Hall",
+    venueNameAr: "قاعة أوفيا",
+    hotelName: "Tolip Hotel Olympic International City",
+    address: "",
+    addressAr: "فندق توليب المدينة الأولمبية الدولية",
     // رابط الخريطة المرسل من المستخدم
-    mapUrl: "https://maps.apple.com/place?coordinate=30.104230,31.278070&name=Blue%20Nile%20Boat%20-%20Maadi%20Cournich%20Cairo,%20Egypt&map=explore",
-    googleMapsUrl: "https://maps.apple.com/place?coordinate=30.104230,31.278070&name=Blue%20Nile%20Boat%20-%20Maadi%20Cournich%20Cairo,%20Egypt&map=explore",
-    // تضمين الخريطة عبر إحداثيات المكان (30.104230, 31.278070)
-    mapEmbedIframe: "https://maps.google.com/maps?q=30.104230,31.278070&hl=en&z=15&output=embed"
+    mapUrl: "https://www.google.com/maps/search/Tolip%20Hotel%20Olympic%20International%20City/@29.900556564331055,31.682004928588867,17z?hl=en",
+    googleMapsUrl: "https://www.google.com/maps/search/Tolip%20Hotel%20Olympic%20International%20City/@29.900556564331055,31.682004928588867,17z?hl=en",
+    // تضمين خريطة Google Maps بالإحداثيات الدقيقة
+    mapEmbedIframe: "https://maps.google.com/maps?q=29.900556564331055,31.682004928588867&hl=en&z=16&output=embed"
   },
 
   // تأكيد الحضور ورسائل التهنئة للعروسين (RSVP)

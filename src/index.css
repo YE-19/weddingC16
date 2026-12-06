@@ -682,12 +682,12 @@ html, body {
 
 .timing-big-hour {
   font-family: var(--font-serif-luxury);
-  font-size: 2.8rem;
+  font-size: 2.25rem;
   color: var(--color-burgundy-deep);
   font-weight: 600;
   letter-spacing: 1px;
   margin-bottom: 8px;
-  line-height: 1;
+  line-height: 1.15;
 }
 
 .timing-date-row {
@@ -827,7 +827,7 @@ html, body {
 .hotel-name-sub {
   font-size: 1rem;
   color: var(--color-burgundy-soft);
-  margin-bottom: 6px;
+  margin-bottom: 14px;
 }
 
 .address-full-text {
@@ -1641,7 +1641,7 @@ html, body {
   }
 
   .timing-big-hour {
-    font-size: 2.3rem;
+    font-size: 1.85rem;
   }
 
   .single-photo-card {
